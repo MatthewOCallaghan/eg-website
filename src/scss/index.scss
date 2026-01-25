@@ -449,6 +449,8 @@ footer {
     flex-wrap: wrap;
     justify-content: center;
 
+    padding-bottom: units-to-size(0.4);
+
     div {
         margin: units-to-size(0.4);
         text-align: center;
@@ -473,7 +475,7 @@ footer {
         text-decoration: none;
     }
 
-    .smallprint {
+    .links {
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -482,9 +484,18 @@ footer {
             font-family: $handwriting;
         }
 
-        small:first-of-type {
+        small {
             margin-bottom: 20px;
         }
+
+        small:last-of-type {
+            margin-bottom: 0;
+        }
+    }
+
+    .copyright {
+        width: 100%;
+        text-align: center;
     }
 
     small {
@@ -630,6 +641,7 @@ footer {
 
     footer {
         background-size: min-units-to-size(5.5);
+        padding-bottom: min-units-to-size(0.4);
 
         div {
             margin: min-units-to-size(0.4);
@@ -643,8 +655,3 @@ Colours:
 Arrow in mutable: 153, 153, 153, 31
 Arrow in fixed: 200, 200, 200, 255
 */
-
-// TODO: REMOVE WHEN RELEASED ON APP STORE
-header p {
-    margin-bottom: 0;
-}

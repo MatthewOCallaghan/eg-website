@@ -8,12 +8,13 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: center;
     padding: Max(5vw, 25px);
     min-height: 100%;
     box-sizing: border-box;
 }
 
-h1, p, a {
+h1, h2, p, a, iframe {
     text-align: center;
     color: black;
     margin: 0;
@@ -23,6 +24,12 @@ h1, p, a {
 h1 {
     font-family: $marker;
     font-size: Max(4vw, 40px);
+}
+
+h2 {
+    font-family: $marker;
+    font-size: Max(3vw, 30px);
+    margin-top: 20px;
 }
 
 p, a {
