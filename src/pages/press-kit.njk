@@ -1,18 +1,7 @@
-<html lang="en"> 
-    <head>
-        <title>Press Kit - Experimental Gravity</title>
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap" rel="stylesheet">
+{% set page = "press-kit" %}
+{% extends "layout.njk" %}
 
-        <!-- build:css css/press-kit.min.css -->
-        <link rel="stylesheet" type="text/css" href="css/normalise.css">
-        <link rel="stylesheet" type="text/css" href="css/secondary-page.css">
-        <!-- endbuild -->
-
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Press kit for mobile game Experimental Gravity">
-    </head>
-    <body>
+{% block content %}
         <h1>Press Kit</h1>
         <p>Experimental Gravity is the unique physics-based puzzle game that puts you in control of gravity.</p>
         <p>Contact: <a href="mailto:press@experimentalgravity.com">press@experimentalgravity.com</a>.</p>
@@ -27,5 +16,4 @@
         <a href="downloads/screenshots/iPadPro4thGen.zip" download="iPadPro4thGen">Download iPad 4th Generation screenshots</a>
         <a href="downloads/screenshots/iPadPro2ndGen.zip" download="iPadPro2ndGen">Download iPad 2nd Generation screenshots</a>
         <a href="index.html" class="home-link">Go to hompage</a>
-    </body>
-</html>
+{% endblock %}

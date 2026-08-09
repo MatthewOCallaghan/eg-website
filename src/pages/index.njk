@@ -1,31 +1,22 @@
-<html lang="en"> 
-    <head>
-        <title>Experimental Gravity - the physics-based puzzle game on iOS</title>
-        <link rel="preconnect" href="https://fonts.gstatic.com">
-        <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Permanent+Marker&display=swap" rel="stylesheet">
+{% set page = "index" %}
+{% extends "layout.njk" %}
 
-        <!-- build:css css/index.min.css -->
-        <link rel="stylesheet" type="text/css" href="css/normalise.css">
-        <link rel="stylesheet" type="text/css" href="css/index.css">
-        <!-- endbuild -->
-
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Experimental Gravity is the unique physics-based puzzle game that puts you in control of gravity. Available now on iOS!">
-
+{% block head %}
         <script type="application/ld+json">
             {
               "@context": "https://schema.org",
               "@type": "VideoObject",
               "name": "Experimental Gravity - OUT NOW",
               "description": "Experimental Gravity is the unique new physics-based puzzle game that puts you in control of gravity. It is available on the App Store now.",
-              "thumbnailUrl": "https://www.experimentalgravity.com/images/app-preview-thumbnail.jpg",
+              "thumbnailUrl": "https://matthewocallaghan.github.io/eg-website/images/app-preview-thumbnail.jpg",
               "uploadDate": "2021-03-01T09:00:00+00:00",
               "duration": "PT29S",
-              "contentUrl": "https://www.example.com/videos/app-preview.mp4"
+              "contentUrl": "https://matthewocallaghan.github.io/eg-website/videos/app-preview.mp4"
             }
         </script>
-    </head>
-    <body>
+{% endblock %}
+
+{% block content %}
 
         <div class="banner">
             <p>Experimental Gravity is no longer available on the App Store. Thanks to everyone who played!</p>
@@ -34,7 +25,7 @@
         <header class="graph-paper">
             <div class="arrows-cover"></div>
             <div class="arrows"></div>
-            
+
             <div class="contents">
                 <div class="social">
                     <a href="https://www.youtube.com/channel/UCesx4XJR_iaRpPF36geNlRA" target="_blank">
@@ -48,7 +39,7 @@
                     <img alt="Download on the App Store" src="images/app-store-download.svg">
                 </button>
             </div>
-            
+
         </header>
         <div id="fixed-field">
             <div class="arrows-cover-fixed"></div>
@@ -58,7 +49,7 @@
                 <div class="orb-image"></div>
             </div>
             <div class="boundary"></div>
-            
+
         </div>
         <section id="about" class="graph-paper">
             <div class="container">
@@ -94,13 +85,14 @@
             </div>
             <div class="links">
                 <small><a href="privacy-policy.html">Privacy policy</a></small>
-                <small><a href="press-kit.html">Press kit</a></small>                
+                <small><a href="press-kit.html">Press kit</a></small>
             </div>
             <small class="copyright">&copy;2026 Matthew <span class="before-apostrophe">O</span>'Callaghan</small>
         </footer>
-        <!-- build:js js/index.min.js -->
+{% endblock %}
+
+{% block scripts %}
         <script type="text/javascript" src="js/orb-speed.js" defer></script>
-        <!-- endbuild -->
         <script>
             var resizeTimer;
             function reset() {
@@ -113,5 +105,4 @@
             window.addEventListener("resize", reset);
             window.addEventListener("orientationchange", reset);
         </script>
-    </body>
-</html>
+{% endblock %}
