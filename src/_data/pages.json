@@ -1,0 +1,17 @@
+{
+    "index": {
+        "title": "Experimental Gravity - the physics-based puzzle game on iOS",
+        "description": "Experimental Gravity is the unique physics-based puzzle game that puts you in control of gravity. Available now on iOS!",
+        "cssFile": "index"
+    },
+    "press-kit": {
+        "title": "Press Kit - Experimental Gravity",
+        "description": "Press kit for mobile game Experimental Gravity",
+        "cssFile": "secondary-page"
+    },
+    "privacy-policy": {
+        "title": "Privacy Policy - Experimental Gravity",
+        "description": "Privacy policy for mobile game Experimental Gravity",
+        "cssFile": "secondary-page"
+    }
+}
